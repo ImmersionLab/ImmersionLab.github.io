@@ -380,9 +380,29 @@ p  { line-height: 1.75; }
    ════════════════════════════════ */
 .hero-light {
   background: var(--white);
-  padding-block: 5rem 4rem;
+  padding-block: 1.75rem 2.5rem;
+  /* Fill the first screen (below the ~66px navbar) so the next section doesn't peek in. */
+  min-height: calc(100vh - 66px);
 }
-.hero-light-content { max-width: 780px; }
+.hero-light-inner {
+  max-width: 1340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+/* Tighter vertical rhythm in the home hero so the GIF is visible without scrolling. */
+.hero-light-inner .hero-light-title { font-size: clamp(2.2rem, 4.5vw, 3.25rem); margin-bottom: 1rem; }
+.hero-light-inner .hero-light-eyebrow { margin-bottom: .6rem; }
+.hero-light-inner .hero-manifesto-lead { margin-bottom: .9rem; }
+.hero-light-inner .hero-manifesto-list { gap: .7rem; }
+.hero-light-inner .hero-manifesto-list li { line-height: 1.65; }
+.hero-light-inner .hero-light-tagline { margin-bottom: 1.4rem; }
+.hero-light-inner .hero-manifesto { margin-bottom: 1.4rem; }
+.hero-light-content { width: 100%; }
+.hero-light-content .hero-actions { justify-content: center; }
+/* Shrinks on short screens so the whole GIF stays above the fold. */
+.hero-light-media { width: 100%; max-width: clamp(260px, calc((100vh - 600px) * 2), 760px); }
 .hero-light-eyebrow {
   font-family: 'Inter', sans-serif;
   font-size: .75rem;
@@ -416,9 +436,9 @@ p  { line-height: 1.75; }
   font-size: clamp(1.05rem, 2vw, 1.35rem);
   line-height: 1.6;
   color: var(--text-muted);
-  margin-bottom: 2.75rem;
+  margin-bottom: 1.75rem;
 }
-.hero-manifesto { margin-bottom: 2.5rem; }
+.hero-manifesto { margin-bottom: 1.75rem; }
 .hero-manifesto-lead {
   font-family: 'Merriweather', Georgia, serif;
   font-size: clamp(1.15rem, 2vw, 1.4rem);
