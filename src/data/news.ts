@@ -36,7 +36,20 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   // ── 2026 ──────────────────────────────────────────────────
-    {
+    
+  {
+    slug: 'dfd-2026-group',
+    title: 'Zoey, Arturo, Elyse, Azzurra and Khoi presented their work at DFD 2026!',
+    date: 'November 23, 2026',
+    shortDate: 'Nov 2026',
+    year: 2026,
+    category: 'Conference',
+    tagClass: 'tag-purple',
+    summary:
+      'Zoey, Arturo, Elyse, Azzurra and Khoi presented five talks at the APS Division of Fluid Dynamics annual meeting in Orlando, FL',
+    body: `<p>Zoey, Arturo, Elyse, Azzurra and Khoi presented five talks at the APS Division of Fluid Dynamics annual meeting in Orlando, FL.</p>`,
+  },
+  {
     slug: 'srikumar-phd-defense',
     title: 'Congratulations to Srikumar for defending his PhD!',
     date: 'September 21, 2026',
