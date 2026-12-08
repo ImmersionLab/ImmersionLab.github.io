@@ -58,6 +58,13 @@ p  { line-height: 1.75; }
 }
 .section { padding-block: 5rem; }
 .section-alt { background: var(--gray-50); }
+.section-note {
+  font-size: .85rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-top: -.5rem;
+  margin-bottom: 1.5rem;
+}
 
 /* Justified prose — applied to multi-line body copy only.  Short or narrow
    text (cards, captions, one-line leads) is left ragged-right on purpose:
