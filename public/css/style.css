@@ -662,6 +662,10 @@ p  { line-height: 1.75; }
   border: 1px solid var(--gray-200);
   display: block;
 }
+.about-image--logo {
+  aspect-ratio: 2/1;
+  object-fit: contain;
+}
 .about-image-placeholder {
   width: 100%;
   aspect-ratio: 4/3;
