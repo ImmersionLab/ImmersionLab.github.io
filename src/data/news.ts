@@ -4,6 +4,11 @@
 //  in the fields.  The list page and detail page are generated
 //  automatically from this array.
 //
+//  When listing several group members (titles, summaries, bodies),
+//  order names by time in the group, most senior first
+//  (e.g. "Andres, Zoey and Arturo ..."). The Team page instead
+//  sorts alphabetically by last name.
+//
 //  Fields
 //  ──────
 //  slug      – URL slug, e.g. "immersa-v05-released"

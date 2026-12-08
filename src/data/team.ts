@@ -2,6 +2,15 @@
 //  TEAM DATA
 //  Edit the arrays below to add, remove, or update members.
 //
+//  ORDERING
+//  ────────
+//  Current members (faculty, grad students, undergrads): list people
+//  alphabetically by LAST NAME.
+//  Compound surnames count as a whole, e.g. "Arturo Machado Burgos"
+//  sorts under "Machado Burgos" (so before "Meo").
+//  (Elsewhere on the site, e.g. news items, names go in order of
+//  time in the group, most senior first.)
+//
 //  Faculty fields
 //  ──────────────
 //  initials    – 2-letter initials shown in the avatar circle
@@ -105,17 +114,6 @@ export const FACULTY: FacultyMember[] = [
 // ── Graduate Students ─────────────────────────────────────────
 export const GRAD_STUDENTS: GradStudent[] = [
   {
-    initials: 'AMB',
-    name: 'Arturo Machado Burgos',
-    role: 'PhD Student',
-    focus: 'Arturo is a Ph.D. student in the Department of Mechanical Science and Engineering at UIUC. His research focuses on computational fluid–structure interaction, with particular interest in mechanical metamaterials, immersed boundary methods, and unsteady aerodynamic flows. He also has broader interests in scientific machine learning and data-driven modeling for fluid mechanics.',
-    email: 'your-email@illinois.edu',
-    photo: '/images/team/arturo-burgos.png',
-    github:   'https://github.com/arturofburgos',
-    linkedin: 'https://www.linkedin.com/in/arturofburgos/',
-    scholar:  'https://scholar.google.com/citations?hl=en&user=6ZHP0c4AAAAJ',
-  },
-  {
     initials: 'ZF',
     name: 'Zoey Flynn',
     role: 'PhD Student',
@@ -134,6 +132,17 @@ export const GRAD_STUDENTS: GradStudent[] = [
     photo: '/images/team/elyse-jones.png',
     linkedin: 'https://www.linkedin.com/in/elyse-jones/',
     scholar: 'https://scholar.google.com/citations?hl=en&user=Ao_1DFwAAAAJ',
+  },
+  {
+    initials: 'AMB',
+    name: 'Arturo Machado Burgos',
+    role: 'PhD Student',
+    focus: 'Arturo is a Ph.D. student in the Department of Mechanical Science and Engineering at UIUC. His research focuses on computational fluid–structure interaction, with particular interest in mechanical metamaterials, immersed boundary methods, and unsteady aerodynamic flows. He also has broader interests in scientific machine learning and data-driven modeling for fluid mechanics.',
+    email: 'your-email@illinois.edu',
+    photo: '/images/team/arturo-burgos.png',
+    github:   'https://github.com/arturofburgos',
+    linkedin: 'https://www.linkedin.com/in/arturofburgos/',
+    scholar:  'https://scholar.google.com/citations?hl=en&user=6ZHP0c4AAAAJ',
   },
   {
     initials: 'AM',
