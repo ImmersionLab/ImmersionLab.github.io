@@ -96,7 +96,7 @@ export const FACULTY: FacultyMember[] = [
     ],
     email: 'agoza@illinois.edu',
     website: 'https://aerospace.illinois.edu/directory/profile/agoza',
-    photo: '/images/team/andres-goza2.png',
+    photo: '/images/team/andres-goza.png',
     github: 'https://github.com/ImmersionLab',
     scholar: 'https://scholar.google.com/citations?user=l7tRwZgAAAAJ&hl=en&oi=ao'
   },
@@ -141,9 +141,19 @@ export const GRAD_STUDENTS: GradStudent[] = [
     role: 'PhD Student',
     focus: 'Azzurra is a Ph.D. candidate in the Department of Aerospace Engineering at UIUC. Her research focuses on numerical methods for incompressible flows, with particular attention on higher order techniques and fluid–structure interaction algorithms. Her work aims to improve the accuracy and numerical cost of immersed methods involving complex moving boundaries and unsteady aerodynamic flows.',
     email: 'ameo@illinois.edu',
-    photo: '/images/team/azzurra-meo.jpeg',
+    photo: '/images/team/azzurra-meo.png',
     github:   'https://github.com/meoazz',
     linkedin: 'https://www.linkedin.com/in/azzurra-m1108/',
+  },
+  {
+    initials: 'KN',
+    name: 'Khoi Nguyen',
+    role: 'MS Student',
+    focus: 'Khoi is a M.S. student in the Department of Aerospace Engineering at UIUC. His research focuses on numerical methods and optimization of insect wings.',
+    email: 'khoihn2@illinois.edu',
+    photo: '/images/team/khoi-nguyen.png',
+    github:   'https://github.com/khoihuunguyen03',
+    linkedin: 'https://www.linkedin.com/in/khoi-nguyen-8ab8ba293/',
   },
 ];
 
@@ -174,14 +184,7 @@ export const GRAD_ALUMNI: Alumnus[] = [
 ];
 
 // ── Undergraduate Researchers ─────────────────────────────────
-export const UNDERGRADS: Undergrad[] = [
-  {
-    initials: 'KN',
-    name: 'Khoi Nguyen',
-    role: 'Undergraduate Researcher',
-    focus: 'AE @UIUC',
-  },
-];
+export const UNDERGRADS: Undergrad[] = [];
 
 // ── Undergraduate Alumni ──────────────────────────────────────
 export const UNDERGRAD_ALUMNI: UndergradAlumnus[] = [
